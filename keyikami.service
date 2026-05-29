@@ -1,0 +1,14 @@
+[Unit]
+Description=KeyiKami服务
+After=network.target
+
+[Service]
+ExecStart=/usr/local/keyikami/keyi_server /usr/local/keyikami/config.yaml
+WorkingDirectory=/usr/local/keyikami
+User=root
+Group=root
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
