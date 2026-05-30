@@ -1,3 +1,1 @@
-
-INSERT INTO users (nickname, email, password) 
-VALUES ('李炙','***REDACTED***','***REDACTED***');
+-- 敏感数据已移除，请使用环境变量或密钥管理器管理密码
